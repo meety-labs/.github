@@ -21,10 +21,15 @@ We enjoy building useful software that is easy to use, thoughtfully engineered a
 
 ### Meety — Meet, simply.
 
-Pick a name, start a meeting, share a link. No accounts, no client installation and no database required. Audio, video and screen sharing run through your own Meety and LiveKit deployment, with explicit controls for microphone and camera capture.
+[![Release](https://img.shields.io/github/v/release/russlank/meety?sort=semver&style=flat-square&logo=github&label=Release&color=0d9488)](https://github.com/russlank/meety/releases/latest)
+[![Docker Hub](https://img.shields.io/docker/v/russlank/meety?sort=semver&style=flat-square&logo=docker&label=Docker%20Hub&color=2496ED)](https://hub.docker.com/r/russlank/meety/tags)
+[![Docker Pulls](https://img.shields.io/docker/pulls/russlank/meety?style=flat-square&logo=docker&label=Pulls&color=2496ED)](https://hub.docker.com/r/russlank/meety)
+[![License](https://img.shields.io/github/license/russlank/meety?style=flat-square&color=0d9488)](https://github.com/russlank/meety/blob/main/LICENSE)
+
+Pick a name, start a meeting, share a link. No accounts, no client installation and no database required. Audio, video and screen sharing run through your own Meety and LiveKit deployment, with explicit controls for microphone and camera capture. A floating view keeps the meeting in a small window on top while you work elsewhere. Runs with Docker Compose or on Kubernetes.
 
 <p align="center">
-  <a href="https://github.com/russlank/meety"><img src="https://raw.githubusercontent.com/russlank/meety/3c8b0d5ca477ede77c359305ba227d3cd2bcfe4a/doc/images/meeting.png" width="820" alt="Meety meeting interface with two simulated participants"></a>
+  <a href="https://github.com/russlank/meety"><img src="https://raw.githubusercontent.com/russlank/meety/v0.1.5/doc/images/meeting.png" width="820" alt="Meety meeting interface with two simulated participants"></a>
 </p>
 
 <sub>Illustrative meeting screenshot from Meety's automated tests using simulated cameras.</sub>
@@ -43,7 +48,7 @@ Meety is currently designed for small meetings on a self-hosted server. Media is
 
 ## What's ahead
 
-We're exploring signed meeting invitations and integration APIs, floating meetings and optional PWA installation, and simplified deployment options. These are development proposals, not released features or promised delivery dates. Meety Tempo is a planned independent companion, not a dependency of the core application.
+We're exploring signed meeting invitations and integration APIs, optional PWA installation, and simplified deployment options. These are development proposals, not released features or promised delivery dates. Meety Tempo is a planned independent companion, not a dependency of the core application.
 
 ## Get involved
 
