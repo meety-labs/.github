@@ -4,7 +4,7 @@
 
 Please do not open public issues for suspected vulnerabilities or publish exploit details, private meeting links, tokens, secrets or participant information.
 
-For Meety, follow its [project-specific security policy](https://github.com/russlank/meety/blob/main/SECURITY.md). Use the affected repository's **Security → Report a vulnerability** option when private vulnerability reporting is enabled, or an available private maintainer contact channel. If neither is available, request a private reporting channel without sharing vulnerability details publicly.
+For Meety and Meety Nexus, follow their project-specific security policies ([Meety](https://github.com/russlank/meety/blob/main/SECURITY.md), [Nexus](https://github.com/russlank/meety-nexus/blob/main/SECURITY.md)); Nexus Desktop follows this policy. Use the affected repository's **Security → Report a vulnerability** option when private vulnerability reporting is enabled, or an available private maintainer contact channel. If neither is available, request a private reporting channel without sharing vulnerability details publicly.
 
 Useful reports include the affected version, a minimal reproduction, the expected and observed behavior, impact, and a sanitized description of the environment. Avoid testing against other people's deployments without their authorization.
 

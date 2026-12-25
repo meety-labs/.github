@@ -23,8 +23,8 @@ This repository contains the public GitHub organization profile for [Meety Labs]
 - Suggested display name: **Meety Labs**. Suggested description: **Open communication. Simple by design. Independent by choice.**
 - Enable private vulnerability reporting where supported and review each project's security policy before advertising a private reporting channel. No public contact email is assumed by these files.
 - The current product lives at `russlank/meety`; `meety-labs/meety` is a fork of it, and the Docker Hub image remains `russlank/meety`. Do not change links until the source repository or image actually moves. Pin the product once it belongs to the organization.
-- The screenshot is linked to a release tag (currently `v0.1.5`) rather than to a changing branch. Refresh it deliberately when a release changes the UI.
-- The Meety badges come from shields.io and show the latest GitHub release, the Docker Hub tag, pulls and the license, matching the badges in Meety's own README; they update by themselves. No analytics services are used.
+- The screenshots are linked to release tags (currently Meety and Nexus `v0.5.1`, Desktop `v0.2.1`) rather than to a changing branch. Refresh them deliberately when a release changes the UI.
+- The badges come from shields.io and show the latest GitHub release, Docker Hub tag and pulls (Meety, Nexus), downloads and platforms (Desktop) and the license, matching the projects' own READMEs; they update by themselves. No analytics services are used.
 - The default community files apply to eligible organization repositories without their own equivalents; the existing Meety repository under the personal account retains its own policies.
 - Keep planned features marked as planned, and check links, banner rendering in both themes and the public profile view after changes.
 
