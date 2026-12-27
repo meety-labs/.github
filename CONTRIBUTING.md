@@ -2,7 +2,7 @@
 
 Thanks for your interest! Ideas, feedback, bug reports, documentation improvements and code contributions are welcome.
 
-For Meety, start with the project's [contribution guide](https://github.com/russlank/meety/blob/main/CONTRIBUTING.md). Repository-specific guidance takes precedence over this shared guidance.
+For Meety and Meety Nexus, start with the project's contribution guide ([Meety](https://github.com/russlank/meety/blob/main/CONTRIBUTING.md), [Nexus](https://github.com/russlank/meety-nexus/blob/main/CONTRIBUTING.md)). Repository-specific guidance takes precedence over this shared guidance.
 
 - Open an issue before larger changes so we can agree on the approach. Keep pull requests small and focused.
 - Read the relevant architecture and development documentation. Prefer simple, maintainable solutions and respect established interfaces.
